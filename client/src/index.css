@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+/* Custom Styling */
+
+.app-container {
+  @apply min-h-screen flex items-center justify-center bg-blue-100;
+}
+
+.todo-box {
+  @apply bg-blue-50 shadow-lg rounded-2xl p-8 w-[550px] min-h-[200px];
+}
+
+
+.todo-title {
+  @apply text-xl font-semibold flex items-center justify-center text-blue-900 mb-4;
+}
+
+.task-input,
+.task-list {
+  @apply flex items-center justify-center pt-2 text-blue-800;
+}
+
+.task-list-wrapper {
+  @apply space-y-3;
+}
+
+.task-item {
+  @apply flex items-center justify-between bg-white px-6 py-3 rounded-lg shadow-sm border border-blue-200;
+}
+
+.task-text {
+  @apply flex-1 block cursor-pointer text-blue-900 pl-2 transition duration-200 break-words;
+}
+
+.task-done {
+  @apply line-through text-gray-400;
+}
+
+.delete-button {
+  @apply px-5 py-2 ml-2 bg-red-500 hover:bg-red-600 text-white font-medium 
+         rounded-lg transition duration-200 shadow;
+}
+
+.task-input-container {
+  @apply flex items-center gap-4 w-full max-w-xl mx-auto mb-6;
+}
+
+.task-input {
+  @apply flex-1 px-4 py-2 border border-blue-300 rounded-lg shadow-sm 
+         focus:outline-none focus:ring-2 focus:ring-blue-400;
+}
+
+.add-button {
+  @apply px-5 py-2 ml-4 bg-blue-500 hover:bg-blue-600 text-white font-medium 
+         rounded-lg transition duration-200 shadow;
+}
+
+.grayDate {
+  @apply text-xs text-gray-500 pl-2 pt-1
+}
